@@ -1,5 +1,5 @@
 # Guarding
 
-Welcome to the Guarding Wiki, this wiki goes in depth about each configuration and even gives some presets.
+Welcome to the Guarding Wiki, this wiki goes in depth about each configuration and provides recommended presets to use.
 
 You are welcome to suggest presets in the [ExDrill's Mods Discord](https://discord.gg/ERRpzxNUT5).
