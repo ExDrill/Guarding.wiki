@@ -1,5 +1,3 @@
-# Presets
-
 Here are some presets one can use for Guarding.
 
 ### Preset: Default Values
