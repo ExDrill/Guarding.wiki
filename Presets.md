@@ -1,5 +1,5 @@
 # About
-Here are some presets one can use for Guarding.
+This is a list with many provided presets one can use for Guarding, you are welcome to suggest some in the [discord server](discord.gg/ERRpzxNUT5).
 
 ### Preset: Default Values
 ```
